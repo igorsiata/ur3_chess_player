@@ -9,3 +9,5 @@ vision_system/img
 temp_f
 lichess_db_standard_rated_2015-01.pgn.zst
 vision_system
+VID_*.mp4
+*.pptx
